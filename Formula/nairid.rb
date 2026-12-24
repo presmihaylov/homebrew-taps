@@ -2,25 +2,25 @@ class Nairid < Formula
   desc "Nairi agent daemon"
   homepage "https://github.com/nairiai/nairid"
   license "MIT"
-  version "0.0.147"
+  version "0.0.153"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/nairiai/nairid/releases/download/#{version}/nairid-#{version}-darwin-arm64"
-      sha256 "1aa2f462db9b9587dd3633df4d1ec7c578fcddd9a818540572291ad10902da4d"
+      sha256 "3215df52a2250d16bd2ff1f11781e188615b0bf312186561fd1d558dffede41e"
     else
       url "https://github.com/nairiai/nairid/releases/download/#{version}/nairid-#{version}-darwin-x86_64"
-      sha256 "e50b7730b0168172acac384156a5febc1f91a0a64324ab76eb60bc0ddc2aeb87"
+      sha256 "864451c6883e59dc6b60697a727045676f6e81b8dd25ab56e2c0db6074896629"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/nairiai/nairid/releases/download/#{version}/nairid-#{version}-linux-arm64"
-      sha256 "ba2b499ef26f283f32814dabbd2112b03c67007f33f1cb6df6e99297dda1808b"
+      sha256 "a35106698dab5ef4fccdff0b8506236ba4a51286b355d85e43e4c2f2bef309cf"
     else
       url "https://github.com/nairiai/nairid/releases/download/#{version}/nairid-#{version}-linux-x86_64"
-      sha256 "0c23c5176c651889e9312536852b2e4264262ffbf89d36c40973a4ac9bc9c6b7"
+      sha256 "0cd723e0ccf8f96e0649cc1a3bd8c0b205540065be2b67892ff4decd4143d4df"
     end
   end
 
